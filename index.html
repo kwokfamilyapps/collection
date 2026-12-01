@@ -271,6 +271,13 @@ function renderItem(id){
   for(var i=0;i<DATA.items.length;i++) if(DATA.items[i].id===id) it=DATA.items[i];
   if(!it){location.hash="";return;}
 
+  /* 詳情頁：頁首副行原本只有 renderList() 會更新，所以一直停留喺「載入中…」
+     → 喺呢度補返分類名同全站件數 */
+  var ci=catInfo(it.category);
+  document.getElementById("hdrs").innerHTML =
+    (ci.emoji?ci.emoji+" ":"")+esc(ci.zh||it.category||"藏品")+
+    " · 共 "+DATA.items.length+" 件 · 更新於 "+esc(DATA.meta.updated);
+
   var h='<span class="back" onclick="location.hash=\'\'">← 返回目錄</span>';
   var SIDES=(it.photo_sides||[]);
   function sideOf(i){ return String(SIDES[i]==null?"":SIDES[i]).trim(); }
