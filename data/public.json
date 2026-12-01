@@ -4,7 +4,7 @@
   "schema": "momo-collection/v1",
   "owner": "Vernon Kwok",
   "updated": "2026-12-01",
-  "count": 10,
+  "count": 11,
   "note": "只包含公開物品（真品 / 待確認）。仿真、假貨只存私人庫，永不在此檔出現。",
   "densities": [
    {
@@ -303,6 +303,148 @@
     "NAWCC 百科「Burlington Watch Co.」— Burlington Special 字樣只出現喺面盤",
     "行情來源（2026-11-30 實查）：Pocket Watch Database Market、eBay、Wichita Watch Works、Second Hand Horology、PM Time Service、The Parts Preserve",
     "機芯實物金刻字（放大 4–6 倍讀）：BURLINGTON WATCH CO. / CHICAGO / DOUBLE ROLLER / 19 JEWELS / ADJUSTED TO TEMPERATURE & POSITIONS / SAFETY PINION / 2771724"
+   ],
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "watch-003",
+   "category": "watch",
+   "name": "Hamilton 992 · Model 2 · 21 石（1923）",
+   "name_en": "Hamilton Watch Co. Grade 992, Model 2, 16s 21-Jewel, 1923",
+   "era": "美國 · 鐵路錶黃金期（Lancaster, Pennsylvania）",
+   "year": "1923 年（Pocket Watch Database 依序號 1640864 推算）",
+   "issuer": "Hamilton Watch Co.，Lancaster, Pennsylvania — 原廠自製",
+   "authenticity": "pending",
+   "grade": "待收藏者確認 —— 機芯結構與 1923 年規格相符；面盤簽名存疑（Railway Special 屬 992B 期）；錶殼材質待底蓋相確認",
+   "spec": {
+    "brand": "Hamilton Watch Co.，Lancaster, Pennsylvania（美國）",
+    "model": "Grade 992 · Model 2 · 16s · 機芯序號 1640864",
+    "movement": "21 石（Ruby &amp; Sapphire）· 金螺絲固定寶石托 · 槓桿校時 Lever · 3/4 夾板 · 雙層滾輪 Double Roller · 金中心輪 · Reed 調速器 · Breguet 游絲 · 藍寶石擒縱瓦 · 調溫度＋5 方位＋等時性 · 鎳打磨 2nd Pattern（直條 Bar）",
+    "case_no": "",
+    "year_make": "1923（本批 4,800 隻；該級／型號 175 批中第 110 批；該級／型號總產 447,200 隻）",
+    "case_mm": null,
+    "material": "銀白色金屬（鎳或銀合金），錶圈有雕花紋 — 待睇底蓋內側廠印及材質標示確認（Silverode／Coin／10K／20-YEAR）",
+    "originality": "機芯：與 1923 年規格相符 —— 切圈雙金屬擺輪＋金色螺絲（Elinvar 1931 年後才改實心單金屬圈）。面盤：簽「HAMILTON / RAILWAY SPECIAL」；Railway Special 係 Hamilton 註冊商標，但屬 992B（1940–1969）期常用簽名，而 Hamilton 16s 面盤零件目錄 21 款全部簽「Hamilton」、冇一款簽 Railway Special → 最可能係後期或維修時換面盤（存疑，非偽品）。錶殼：未見底蓋內側。",
+    "service_log": "未洗油；行走狀況及每日誤差未測"
+   },
+   "photos": [
+    "watch-hamilton992-1-32eafc.webp",
+    "watch-hamilton992-2-9c11f4.webp"
+   ],
+   "photo_sides": [
+    "正面（面盤）",
+    "機芯（開底）"
+   ],
+   "notes_public": "<b>Grade 992 —— Hamilton 史上最暢銷嘅鐵路錶機芯。</b>1903 年推出，16 size、21 石、調 5 方位，一直生產到 1931 年（之後由 992E／992B 接棒）。PWDB 記錄該級／型號累計產量 <b>447,200 隻</b>；早期統計講到 1940 年已超過 61 萬隻 —— 即係「美國鐵路錶」呢個概念嘅代表作。<br><br><b>Railroad Grade: Yes（正式鐵路認可）</b> —— 呢個係判別鐵路錶最關鍵一格，同「Limited Approval（部分批准）」唔同。條件齊全：槓桿校時、調溫度＋5 方位、21 石、雙層滾輪。<br><br><b>調校容差（PWDB 記錄）</b>：盤上／盤下 ±6 秒；5 方位 ±10 秒；溫度 ±6 秒；總平均 +3～6 秒／日。<br><br><b>⚠️ 面盤存疑（由無虛紀錄，待收藏者判斷）</b>：面盤簽「HAMILTON / RAILWAY SPECIAL」。Railway Special 係 Hamilton 註冊商標，但文獻一致指向佢係 <b>992B（1940–1969）</b>期嘅標準面盤簽名；而 PWDB 編嘅 Hamilton 16 size 面盤零件目錄共 21 款，<b>全部簽「Hamilton」，冇一款簽 Railway Special</b>。呢隻機芯係 1923 年 —— 標準面盤應為單行 HAMILTON。<br><br>不過拍賣紀錄確實有 Grade 992 配 Railway Special 面盤嘅實例，而 Hamilton 當年對換面盤出名寬鬆（NAWCC 有專門討論）。所以判斷係 <b>「最可能係後期或維修換面盤」，唔係偽品</b>。面盤類型（double-sunk 琺瑯）同 PWDB 標明嘅標準類型相符。<br><br><b>錶殼材質未確認</b>：相中係銀白色金屬、錶圈有雕花。要睇底蓋內側廠印（Keystone／Fahys／Wadsworth／Star）同材質標示（Silverode／Coin／10K／20-YEAR）才可以定原裝殼同估價上限。<br><br><b>錶徑未量</b>，唔填。",
+   "history": [
+    "Hamilton Watch Co. 1892 年喺 Pennsylvania 州 Lancaster 成立，由破產嘅 Keystone Standard Watch Co. 同 Illinois 嘅 Aurora Watch Co. 合組而成。",
+    "1903 年推出 Grade 992：16 size、open face、21 石、調 5 方位 —— 配合當時鐵路由 18 size 轉向 16 size 嘅趨勢。",
+    "1923 年出廠（序號 1640864），屬本批 4,800 隻，該級／型號 175 批中第 110 批。",
+    "1924 年起 Hamilton 開始提供原廠裝殼（factory cased）；此前多數係淨機芯賣出，由珠寶商配殼。",
+    "1931 年 Hamilton 引入 Elinvar 游絲，992 改為 992E（實心單金屬擺輪）；1940 年再改 992B（Elinvar Extra＋Aurium 擺輪、調 6 方位、序號以 C 開頭）。",
+    "992 生產至 1931／1940 年代初，係 Hamilton 最暢銷嘅鐵路級機芯。",
+    "PWDB Value Guide：資料覆蓋度 Extensive（充足）；12 個月變化 0.00%（2026-12-01 查閱）。"
+   ],
+   "varieties": [],
+   "market": [
+    {
+     "price": "US$220–330（≈HK$1,720–2,590）",
+     "spec": "私人對私人現實成交區間（行走正常、完整、未洗油）— 無虛推算，非成交紀錄",
+     "source": "無虛 2026-12-01（匯率 7.8324）"
+    },
+    {
+     "price": "US$300–420",
+     "spec": "eBay 標價，行走正常、完整嘅 Grade 992",
+     "source": "allbutnew 行情指引／eBay 2026-11-30"
+    },
+    {
+     "price": "US$345",
+     "spec": "Hamilton 992 16s 21J Model 2 調 5 方位、20 年包金、行走",
+     "source": "eBay 2026-11-30"
+    },
+    {
+     "price": "US$399.99",
+     "spec": "1923 Hamilton 21J 992 Montgomery，鎳展覽殼",
+     "source": "eBay 2026-11-30"
+    },
+    {
+     "price": "US$1,295",
+     "spec": "1923 Hamilton 992 Keystone 殼、槓桿、雙滾輪（明顯偏高標價，唔好當參考）",
+     "source": "eBay 2026-11-30"
+    },
+    {
+     "price": "US$334.79",
+     "spec": "992B 16s 21J Railway Special 槓桿校時 1951，行走（後繼型號，非本件）",
+     "source": "eBay 2026-11-30"
+    },
+    {
+     "price": "US$800",
+     "spec": "992B 21J 包金 Railway Special（偏高標價，非本件）",
+     "source": "eBay 2026-11-30"
+    },
+    {
+     "price": "US$195 / US$295",
+     "spec": "淨機芯＋面盤：待修 US$195；行走 US$295（地板價）",
+     "source": "eBay 2026-11-30"
+    },
+    {
+     "price": "US$102.50（6 口競投中）",
+     "spec": "Hamilton 992 21J open face 白面阿拉伯 16s 拍賣進行中（BIN US$439.95）",
+     "source": "eBay 2026-11-30"
+    },
+    {
+     "price": "HK$1,800–2,600",
+     "spec": "綜合估值（現狀：行走正常、未洗油、面盤存疑、錶殼未確認）— 無虛推算",
+     "source": "無虛 2026-12-01"
+    },
+    {
+     "price": "HK$2,800–3,600",
+     "spec": "估值上限（底蓋確認原裝包金殼＋洗油完成）— 無虛推算",
+     "source": "無虛 2026-12-01"
+    }
+   ],
+   "checklist": [
+    "機芯金刻 <b>HAMILTON WATCH CO.</b> ✓",
+    "機芯金刻 <b>LANCASTER, PA.</b> ✓",
+    "中央 <b>21 JEWELS</b> ✓",
+    "右側弧形 <b>DOUBLE ROLLER</b> ✓",
+    "左側直排 <b>ADJUSTED</b> / <b>5 POSITIONS</b> ✓",
+    "左下金色框序號 <b>1640864</b> —— 相片親眼讀到，與 PWDB 一致 ✓",
+    "夾板：3/4 plate ✓",
+    "打磨：2nd Pattern（直條 Bar）✓",
+    "寶石托：金螺絲固定（rose gold chaton）✓",
+    "擺輪：<b>切圈雙金屬＋金色螺絲</b> —— 1923 年原裝正確（Elinvar 1931 後才改實心圈）✓",
+    "面盤類型：double-sunk（中央凹圈＋秒盤凹入）—— 符合 PWDB「標準面盤類型」✓",
+    "面盤簽名：<b>HAMILTON / RAILWAY SPECIAL</b> —— ⚠️ Railway Special 屬 992B（1940–1969）期簽名，1923 年 992 標準應為單行 HAMILTON → 存疑",
+    "未做 —— <b>底蓋內側廠印</b>（確認錶殼廠、材質、有冇鐵路督察刻記）—— 呢張最決定性",
+    "未做 —— 錶冠側面＋弓耳（確認原裝）",
+    "未做 —— 面盤打斜側光（確認有冇琺瑯髮絲裂紋）",
+    "未做 —— 實測每日誤差、行走狀況"
+   ],
+   "tags": [
+    "Hamilton",
+    "Grade 992",
+    "21 jewels",
+    "Railroad Grade",
+    "1923",
+    "Lancaster PA",
+    "lever set",
+    "鐵路錶",
+    "美國錶"
+   ],
+   "sources": [
+    "Pocket Watch Database 序號 1640864 — Hamilton / Grade 992 / Model 2 / 1923 / Run 4,800 / Grade-Model Run 110 of 175 / Grade-Model 總產 447,200 / 16s / 21j Ruby & Sapphire / Gold Settings (Screw-Set) / Openface / Nickel / 2nd Pattern (Bar) / Lever / 3/4 Plate / Double Roller Yes / Going Barrel / Gold Center Wheel / Reed Regulator / Breguet Hairspring / Sapphire Pallet / Standard Dial Type: Double-Sunk / Adjusted Temp + 5 Positions + Isochronism / 容差 DUvDD ±6s、5P ±10s、Total Average +3-6s/day / Railroad Grade: Yes / Dial Feet 22.3, 38.0, 57.1",
+    "Pocket Watch Database Value Guide（同序號頁）— Data Coverage: Extensive；12 Month Change: 0.00%；Estimate Basis: Recorded Market Data（美元金額欄需登入，未引用）",
+    "Pocket Watch Database 官方 Grade 992 Model 2 16s 參考機芯相（Hamilton-992-16s-Model2.jpg）",
+    "Pocket Watch Database 面盤編目（Hamilton 16 size 共 21 款）— 全部簽「Hamilton」，無 Railway Special 簽名款式",
+    "Pocket Watch Database Blog「Hamilton Watch Company Railroad Dials No. 257 and No. 576」（2021-07-20）— No.576 為 16 size「Blind Mans」面盤，1920 年代 992 主力面盤之一",
+    "allbutnew《Hamilton 992 vs 992E vs 992B: What Changed》— 992 1903 起、16s 21j 調 5 方位、約 1906 年轉雙層滾輪、992 典型標價 US$310–420；「Most 992B say 'Hamilton Railway Special,' a Hamilton trademark」",
+    "RailsWest.com「Hamilton Watch Co.」— Grade 992 16 size open face 21 石調 5 方位，1903–1940 為 Hamilton 最暢銷",
+    "linuxfocus「The Hamilton 992B Railroad Pocket Watch, Hamilton Railway Special」— Railway Special 係 Hamilton 註冊商標；加拿大 Levy Brothers（Hamilton, Ontario）組裝加拿大鐵路用錶",
+    "NAWCC Forums「Hamilton's approach to dials」— Hamilton 對客人指定面盤有相當彈性（換面盤唔必然等於造假）",
+    "行情來源（2026-11-30／12-01 實查）：eBay 多個 992／992B listing、allbutnew 行情指引",
+    "匯率：USD 1 = HKD 7.8324（frankfurter.app 2026-11-30 與 open.er-api.com 2026-12-01 兩個來源一致）",
+    "機芯實物金刻字（放大 3–5 倍讀）：HAMILTON WATCH CO. / LANCASTER, PA. / 21 JEWELS / DOUBLE ROLLER / ADJUSTED 5 POSITIONS / 1640864"
    ],
    "updated": "2026-12-01"
   },
