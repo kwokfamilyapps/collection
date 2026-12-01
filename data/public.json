@@ -4,7 +4,7 @@
   "schema": "momo-collection/v1",
   "owner": "Vernon Kwok",
   "updated": "2026-12-01",
-  "count": 9,
+  "count": 10,
   "note": "只包含公開物品（真品 / 待確認）。仿真、假貨只存私人庫，永不在此檔出現。",
   "densities": [
    {
@@ -160,6 +160,149 @@
     "The Pocket Watch Guy《Waltham Pocket Watch Collector's Guide》— Vanguard 係旗艦、Crescent St. 係主力",
     "行情來源（2026-11-30 實查）：Etsy、eBay、Jones & Horan、PM Time Service",
     "機芯實物金刻字（放大 5–7 倍讀）：12013737 / 23 JEWELS / ADJUSTED / 5 POSITIONS / PATENTED / Vanguard / Waltham, Mass."
+   ],
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "watch-002",
+   "category": "watch",
+   "name": "Burlington Special · Illinois Grade 106 · 19 石（1915）",
+   "name_en": "Burlington Special by Illinois Watch Co., Grade 106, 19-Jewel, 1915",
+   "era": "美國 · 郵購時代（Babson Bros. 郵購公司）",
+   "year": "1915 年（Pocket Watch Database 依序號 2771724 推算）",
+   "issuer": "Illinois Watch Co.（Springfield, Illinois）— 為 Babson Bros. 代造",
+   "authenticity": "pending",
+   "grade": "待收藏者確認 — 相片見未洗油、機芯偏暗啞",
+   "spec": {
+    "brand": "Burlington Special（面盤）／ Burlington Watch Co., Chicago（機芯）— 實際製造 Illinois Watch Co.",
+    "model": "Grade 106 · Model 9 · 16s · 機芯序號 2771724",
+    "movement": "19 石 · 槓桿校時 Lever · 假中心橋板 False Center · Double Roller 雙層滾輪 · Safety Pinion · 調溫度＋方位＋等時性 · 鎳打磨 damascene",
+    "case_no": "",
+    "year_make": "1915（本批 1,900 隻；該級／型號 39 批中第 16 批）",
+    "case_mm": null,
+    "material": "金黃色金屬殼，疑 gold filled — 待睇底蓋內側廠印及材質標示確認",
+    "originality": "待確認 —— 機芯刻字與 PWDB 官方 Grade 106 參考機芯（2684431）及 1915 年同年實物（2108018）相符；面盤為 Burlington 花式（fancy）面盤；錶殼未見底蓋內側",
+    "service_log": "未洗油（機芯偏暗啞、寶石托周圍有氧化）；行走精度待測"
+   },
+   "photos": [
+    "watch-burlington-1-a9512b.webp",
+    "watch-burlington-2-f183ef.webp"
+   ],
+   "photo_sides": [
+    "正面（面盤）",
+    "機芯（開底）"
+   ],
+   "notes_public": "<b>呢個係私標（private label）品牌，唔係錶廠。</b><br><br>Burlington Watch Co. 係芝加哥 <b>Babson Bros.</b> 郵購公司（約 1908–1925）用嘅品牌名，公司喺 Burlington 鐵路隔籬，故而得名；以郵購直銷跳過批發零售，所以售價較低。<br><br>機芯由 <b>Illinois Watch Co.（Springfield，伊利諾州）</b> 代造，機芯刻 BURLINGTON WATCH CO. / CHICAGO；<b>「Burlington Special」呢個名只印喺面盤上</b>（NAWCC 百科）。<br><br><b>核對結果（由無虛做，收藏者未確認，僅供參考）</b>：用 Pocket Watch Database 官方 Illinois Grade 106 參考機芯相（本身都係刻 BURLINGTON WATCH CO.，序號 2684431）＋ ClockSavant 另一隻 1915 年同款實物（序號 2108018）逐字比對，刻字、假中心橋板、波浪 damascene、玫瑰金寶石托、SAFETY PINION 全部一致（詳見「真偽檢查清單」）。<br><br><b>面盤屬花式（fancy）版本</b>：Burlington 當年提供純數字、Montgomery 式（每分鐘都印數字）、花式捲曲數字三款；本件屬第三種，市面零售有溢價。<br><br><b>規格待量</b>：錶徑（mm）未量，唔填。",
+   "history": [
+    "1908 年 Burlington Watch Company 品牌成立，用嚟賣由 Illinois Watch Co. 代造嘅私標錶。",
+    "營運者係芝加哥 Babson Bros. 郵購公司，以郵購直銷跳過批發同零售網絡，所以價錢比同行低。",
+    "公司辦公室就喺 Burlington 鐵路隔籬，「Burlington」個名由此而來。",
+    "1910 年推出以 Illinois Grade 185 為本嘅第二代 Burlington Special；Grade 106 屬另一代 19 石配置。",
+    "本機芯（序號 2771724）1915 年出廠，屬該級／型號 39 批中第 16 批，本批 1,900 隻；級／型號累計 30,100 隻。",
+    "「Burlington Special」字樣只出現喺面盤上；機芯只刻 BURLINGTON WATCH CO. / CHICAGO。",
+    "PWDB 將此級別列為 Railroad Grade: Limited Approval（部分鐵路批准），唔係全面鐵路認可。",
+    "Pocket Watch Database 該批次（1,900 隻）全球只登記 12 隻，佔 0.63%。",
+    "PWDB 估值指南：此級別 12 個月變化 −4.76%，資料覆蓋度「充足」。"
+   ],
+   "varieties": [],
+   "market": [
+    {
+     "price": "US$345（≈HK$2,702）",
+     "spec": "1915 Illinois Burlington 16s 19J Grade 106，行走正常 — 最近似直接對比",
+     "source": "Pocket Watch Database Market"
+    },
+    {
+     "price": "US$195",
+     "spec": "1915 Burlington Special Grade 106 16s 19J — 行走",
+     "source": "eBay"
+    },
+    {
+     "price": "US$240",
+     "spec": "Burlington Special Illinois 19J 16s",
+     "source": "eBay 2026-11-30"
+    },
+    {
+     "price": "US$300",
+     "spec": "Burlington",
+     "source": "eBay 2026-11-30"
+    },
+    {
+     "price": "US$200",
+     "spec": "1916 Burlington 16s 包金 19 石 — 行走（原價 C$278.80）",
+     "source": "eBay 2026-11-30"
+    },
+    {
+     "price": "US$215",
+     "spec": "1916 Burlington 19J 106 Silveroid 殼（已售）",
+     "source": "Wichita Watch Works"
+    },
+    {
+     "price": "US$280",
+     "spec": "Burlington Special 19J 調校，連殼連錶鏈（由 US$329 減價）",
+     "source": "Second Hand Horology"
+    },
+    {
+     "price": "US$425",
+     "spec": "零售 — Burlington by Illinois 16S 花式面盤、鐵路級、三處簽名",
+     "source": "PM Time Service"
+    },
+    {
+     "price": "US$525",
+     "spec": "零售 — Burlington by Illinois 16S 三處簽名",
+     "source": "PM Time Service"
+    },
+    {
+     "price": "US$100 / US$129.99",
+     "spec": "淨機芯（地板價；其中一隻面盤有髮絲）",
+     "source": "eBay / The Parts Preserve"
+    },
+    {
+     "price": "US$455.87",
+     "spec": "Burlington Special Grade 185 16s 19J（高一級別，非本件）",
+     "source": "eBay 2026-11-30"
+    },
+    {
+     "price": "HK$2,100–3,000",
+     "spec": "綜合估值（現狀、行走正常、未洗油）— 無虛推算，非成交紀錄",
+     "source": "無虛 2026-12-01"
+    }
+   ],
+   "checklist": [
+    "機芯左側外弧金刻 <b>BURLINGTON WATCH CO.</b> ✓",
+    "機芯左側內弧（下）<b>CHICAGO</b> ✓",
+    "左上方 <b>DOUBLE ROLLER</b> ✓",
+    "上方 <b>19 JEWELS</b> ✓",
+    "右側弧形 <b>ADJUSTED</b> / <b>TO TEMPERATURE &amp; POSITIONS</b> ✓",
+    "右下 <b>SAFETY PINION</b> ✓",
+    "右側深色刻字序號 <b>2771724</b> —— 與 PWDB 記錄一致 ✓",
+    "夾板型式：<b>False Center 假中心橋板</b> ✓",
+    "打磨：波浪＋直紋 damascene ✓",
+    "寶石托：玫瑰金 chaton ✓",
+    "與參考差異：參考相寫縮寫「ADJS」，本件寫全「ADJUSTED」——屬批次刻字差異，唔算可疑",
+    "未做 —— <b>底蓋內側廠印</b>（確認錶殼係唔係 gold filled、咩廠造、有冇鐵路督察刻記）",
+    "未做 —— 面盤打斜側光（確認冇髮絲裂紋；琺瑯裂扣 20–30%）",
+    "未做 —— 槓桿校時機制測試（拉出錶冠再撥校時桿）",
+    "未做 —— 實測每日誤差、行走狀況"
+   ],
+   "tags": [
+    "Burlington Special",
+    "Illinois",
+    "Grade 106",
+    "19 jewels",
+    "private label",
+    "鐵路式",
+    "mail order",
+    "美國錶"
+   ],
+   "sources": [
+    "Pocket Watch Database 序號 2771724 — Illinois / Grade 106 / Model 9 / 1915 / 16s / 19j / Lever / Bridge Plate False Center / Double Roller / 調溫度方位等時 / Railroad Grade: Limited Approval / Run 1,900 / Grade-Model 總產 30,100 / Registry 12 隻 0.63% / 12 個月 −4.76% / Private Label: Burlington Watch Co.",
+    "Pocket Watch Database 商標頁 Burlington Watch Co. — 為 Babson Bros. 而造，Illinois 代造，約 1908–1925",
+    "Pocket Watch Database 官方 Illinois Grade 106 參考機芯相（本身刻 BURLINGTON WATCH CO. CHICAGO，序號 2684431）",
+    "ClockSavant（美國鐘錶維修師 Eric Greenberg）《Burlington Special pocket watch from 1915》— 1915 年同款實物機芯相（序號 2108018）及機芯質素評語",
+    "RailsWest.com「Illinois Watch Co.」— Burlington Watch Co. 約 1907 年起郵購直銷，至 1920 年代中",
+    "NAWCC 百科「Burlington Watch Co.」— Burlington Special 字樣只出現喺面盤",
+    "行情來源（2026-11-30 實查）：Pocket Watch Database Market、eBay、Wichita Watch Works、Second Hand Horology、PM Time Service、The Parts Preserve",
+    "機芯實物金刻字（放大 4–6 倍讀）：BURLINGTON WATCH CO. / CHICAGO / DOUBLE ROLLER / 19 JEWELS / ADJUSTED TO TEMPERATURE & POSITIONS / SAFETY PINION / 2771724"
    ],
    "updated": "2026-12-01"
   },
