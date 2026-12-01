@@ -425,12 +425,26 @@ function buildSchemaDoc(){
     {key:"composite",zh:"拼接／人造（私人參考）",public:false}];
   return {categories:S.cats,authenticity:auth,private_fields:PRIVATE_FIELDS};
 }
+function specPrivateKeys(catKey){
+  var out=[], fs=(catOf(catKey)||{}).fields||[];
+  for(var i=0;i<fs.length;i++) if(fs[i].private) out.push(fs[i].k);
+  return out;
+}
+/* 🔒 由 spec 剝走 schema 標明 private 嘅欄位（例如手錶 case_no），
+   否則值會靜靜跟 spec 進入 data/public.json，全世界都 fetch 到。 */
+function stripPrivateSpec(o){
+  if(!o.spec||typeof o.spec!=="object") return;
+  var pk=specPrivateKeys(o.category), sp={};
+  Object.keys(o.spec).forEach(function(k){ if(pk.indexOf(k)<0) sp[k]=o.spec[k]; });
+  if(Object.keys(sp).length) o.spec=sp; else delete o.spec;
+}
 function buildPublic(){
   var out=[], dropped=[];
   S.db.items.forEach(function(it){
     if(!isPublicAuth(it.authenticity)){ dropped.push(it); return; }
     var o={};
     PUBLIC_FIELDS.forEach(function(k){ if(it[k]!==undefined&&it[k]!==null&&it[k]!=="") o[k]=it[k]; });
+    stripPrivateSpec(o);
     out.push(o);
   });
   var doc={meta:{version:1,schema:"momo-collection/v1",owner:"Vernon Kwok",
@@ -884,11 +898,17 @@ function openPreview(){
   var leaks=[];
   r.doc.items.forEach(function(x){
     PRIVATE_FIELDS.forEach(function(k){ if(x[k]!==undefined) leaks.push(x.id+"."+k); });
+    /* spec 內部嘅 private 欄位都要查（例如 watch.case_no） */
+    if(x.spec&&typeof x.spec==="object"){
+      specPrivateKeys(x.category).forEach(function(k){
+        if(x.spec[k]!==undefined&&x.spec[k]!=="") leaks.push(x.id+".spec."+k);
+      });
+    }
   });
   $("leakchk").innerHTML=leaks.length?
     '<span style="color:#8a2b2b">⚠️ 發現 '+leaks.length+' 個私人欄位漏出：'+esc(leaks.join(", "))+"</span>":
-    '<span style="color:#3d5a1e">✅ 零私人欄位漏出（白名單匯出，'+
-      PRIVATE_FIELDS.length+" 個私人欄位全部擋住）</span>";
+    '<span style="color:#3d5a1e">✅ 零私人欄位漏出（白名單匯出＋spec 內 private 欄剝除，'+
+      PRIVATE_FIELDS.length+" 個品項欄位全部擋住）</span>";
   S.view="preview";
 }
 
