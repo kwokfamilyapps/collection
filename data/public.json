@@ -4,7 +4,7 @@
   "schema": "momo-collection/v1",
   "owner": "Vernon Kwok",
   "updated": "2026-12-01",
-  "count": 11,
+  "count": 12,
   "note": "只包含公開物品（真品 / 待確認）。仿真、假貨只存私人庫，永不在此檔出現。",
   "densities": [
    {
@@ -445,6 +445,162 @@
     "行情來源（2026-11-30／12-01 實查）：eBay 多個 992／992B listing、allbutnew 行情指引",
     "匯率：USD 1 = HKD 7.8324（frankfurter.app 2026-11-30 與 open.er-api.com 2026-12-01 兩個來源一致）",
     "機芯實物金刻字（放大 3–5 倍讀）：HAMILTON WATCH CO. / LANCASTER, PA. / 21 JEWELS / DOUBLE ROLLER / ADJUSTED 5 POSITIONS / 1640864"
+   ],
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "watch-004",
+   "category": "watch",
+   "name": "Hamilton 992B · Model 5 · 21 石（1945）",
+   "name_en": "Hamilton Watch Co. Grade 992B, Model 5, 16s 21-Jewel, 1945",
+   "era": "美國 · 鐵路錶終章（Lancaster, Pennsylvania）",
+   "year": "1945 年（Pocket Watch Database 依序號 C110065 推算）",
+   "issuer": "Hamilton Watch Co.，Lancaster, Pennsylvania — 原廠自製",
+   "authenticity": "pending",
+   "grade": "待收藏者確認 —— 機芯刻字、序號、方位數、面盤簽名全部與 PWDB 的 992B 記錄相符；錶殼原裝度及材質待開底蓋確認",
+   "spec": {
+    "brand": "Hamilton Watch Co.，Lancaster, Pennsylvania（美國）",
+    "model": "Grade 992B · Model 5 · 16s · 機芯序號 C110065",
+    "movement": "21 石（Ruby & Sapphire）· 槓桿校時 Lever · 3/4 夾板 · 雙層滾輪 Double Roller · Aurium 單金屬擺輪 · Elinvar Extra 游絲 · 調溫度＋6 方位 · 波浪式 damascene 鎳打磨 · 玫瑰金 chaton · 藍鋼螺絲",
+    "case_no": "",
+    "year_make": "1945（本批 24,700 隻；該級／型號 32 批中第 5 批；992B Model 5 總產 531,750 隻；992B 全級 685,500 隻）",
+    "case_mm": null,
+    "material": "金黃色金屬（極可能 10K 包金 gold filled，待底蓋內側鋼印確認）；錶圈邊雙排珠鏈／繩紋（beaded／rope）；深坑紋錶冠；圓環弓耳（非 bar-over-crown）",
+    "originality": "機芯：與 1945 年 992B 規格完全相符 —— 實心單金屬擺輪（Aurium）、調 6 方位、C 字頭序號。面盤：簽 HAMILTON / RAILWAY SPECIAL，屬 992B 標準簽名，對期；雙層凹心琺瑯、重型 Gothic 數字、邊緣分鐘細字＋紅色 5 分鐘數字，全部符合。錶殼：未見底蓋內側，原裝型號待確認。",
+    "service_log": "未洗油；行走狀況及每日誤差未測"
+   },
+   "photos": [
+    "watch-hamilton992b-1-8950c5.webp",
+    "watch-hamilton992b-2-fdbc82.webp"
+   ],
+   "photo_sides": [
+    "正面（面盤）",
+    "機芯（開底）"
+   ],
+   "notes_public": "<b>Grade 992B —— Hamilton 最後一代美國製鐵路袋錶機芯。</b>1940 年接替 992E 推出，生產至 1969 年；規格比 1920 年代嘅 992 高一整代。<br><br><b>Railroad Grade: Yes（正式鐵路認可）</b> —— 槓桿校時、調溫度＋<b>6 方位</b>、21 石、雙層滾輪，全部齊。<br><br><b>同 1920 年代 992 嘅分別（三個關鍵）</b>：①5 方位 → <b>6 方位</b>；②Breguet 鋼游絲 → <b>Elinvar Extra</b>（抗溫差、抗磁）；③切圈雙金屬擺輪 → <b>Aurium 單金屬擺輪</b>（免調溫差）。所以 992B 雖然年代較後、產量更大，市場價反而普遍高過同年份段嘅 992 —— 唔止規格好，仲有「美國鐵路錶終章」嘅收藏意義。<br><br><b>✅ 面盤對期（同本收藏另一件 1923 年 992 唔同）</b>：此面盤簽 <b>HAMILTON ／ RAILWAY SPECIAL</b>。文獻一致指出 Railway Special 係 Hamilton 註冊商標，而且<b>大部分 992B 都印呢個簽名</b>。加上雙層凹心（double-sunk）琺瑯、重型 Gothic 粗黑數字、外圈每分鐘細字＋紅色 5 分鐘數字、秒盤十字線 —— 全部係 992B 標準配置，<b>冇換面盤疑點</b>。<br><br><b>⚠️ 錶殼未確認</b>：實物係金黃色金屬、錶圈邊有<b>雙排珠鏈／繩紋（beaded／rope）</b>、深坑紋錶冠、圓環弓耳（唔係 bar-over-crown）。992B 出廠常見原廠殼有 Model 2／Model 5／Model 11／Model 17，但<b>要開底蓋睇內側廠印</b>（Hamilton 原廠型號鋼印、10K GOLD FILLED／Wadsworth／Star／Keystone）才可以定原裝度同估價上限。<br><br><b>產量</b>：本批 24,700 隻；該級／型號（992B Model 5）總產 <b>531,750 隻</b>；整個 992B 級累計 <b>685,500 隻</b> —— 數量大、冇稀有溢價，屬「戴／欣賞／收藏核心」多過投資。PWDB 12 個月變化 <b>−0.33%</b>（接近持平）。<br><br><b>未做</b>：行走狀況、每日誤差、洗油紀錄、錶徑／重量未量。",
+   "history": [
+    "Hamilton Watch Co. 1892 年喺 Pennsylvania 州 Lancaster 成立。",
+    "1931 年 Hamilton 引入 Elinvar 游絲，992 改為 992E（實心單金屬擺輪）。",
+    "1940 年推出 992B：Elinvar Extra＋Aurium 擺輪、調 6 方位、序號改用 C 字頭 —— 係 Hamilton 二戰及戰後鐵路錶主力。",
+    "1945 年出廠（序號 C110065），屬本批 24,700 隻，該級／型號 32 批中第 5 批。",
+    "992B 一直生產到 1969 年 Hamilton 停產美國本土機芯為止，被視為「最後一款美國製鐵路袋錶」。",
+    "PWDB Value Guide：資料覆蓋度 Extensive（充足）；12 個月變化 −0.33%（2026-12-01 查閱）。"
+   ],
+   "varieties": [],
+   "market": [
+    {
+     "price": "US$664.95",
+     "spec": "<b>1946 Hamilton 992B Model 5 16s 21j 鐵路級、包金</b> —— 年份段／型號／材質最接近本件",
+     "source": "Pocket Watch Database「Similar Watches For Sale」2026-12-01 實查"
+    },
+    {
+     "price": "US$700.00",
+     "spec": "992B Railway Special 21J <b>包金黃色</b> —— 殼色最接近本件",
+     "source": "Pocket Watch Database / eBay 2026-12-01"
+    },
+    {
+     "price": "US$450.00",
+     "spec": "1942 Railway Special 992B 16s Model 5 21J（<b>AS IS 不保證行走</b>）—— 即係唔行都有呢個標價",
+     "source": "Pocket Watch Database / eBay 2026-12-01"
+    },
+    {
+     "price": "US$329.99",
+     "spec": "1941 992B 16S 21J <b>10K 包金</b>（序號 C54797）",
+     "source": "Pocket Watch Database / eBay 2026-12-01"
+    },
+    {
+     "price": "US$569.95",
+     "spec": "1942 二戰期 992B Railway Special 21j 16s <b>swing case</b>",
+     "source": "Pocket Watch Database / eBay 2026-12-01"
+    },
+    {
+     "price": "US$595.00",
+     "spec": "早期 16s 992B 21 石",
+     "source": "Pocket Watch Database / eBay 2026-12-01"
+    },
+    {
+     "price": "US$557.00",
+     "spec": "Hamilton Railway Special 992B 21J 16s 白面開面",
+     "source": "Pocket Watch Database / eBay 2026-12-01"
+    },
+    {
+     "price": "US$750.00",
+     "spec": "Vintage 992B <b>10K 包金</b>「Estate」",
+     "source": "Pocket Watch Database / eBay 2026-12-01"
+    },
+    {
+     "price": "US$334.79",
+     "spec": "992B 16s 21J Railway Special 槓桿校時 1951，<b>行走</b>",
+     "source": "eBay 2026-12-01"
+    },
+    {
+     "price": "C$571（≈US$410）",
+     "spec": "992B 1956 不鏽鋼、調 6 方位，<b>行走</b>",
+     "source": "eBay 2026-12-01"
+    },
+    {
+     "price": "US$725",
+     "spec": "992B 錶商<b>成交</b>紀錄（Chrono24）—— 屬偏高成交",
+     "source": "EveryWatch 記錄，2025-12"
+    },
+    {
+     "price": "US$515",
+     "spec": "992B 原裝 Hamilton 面盤、10K Rolled Gold Plate",
+     "source": "Etsy 2026-12-01"
+    },
+    {
+     "price": "€427.95",
+     "spec": "1952 Hamilton 992B（歐洲錶商）",
+     "source": "Second Hand Horology 2026-12-01"
+    },
+    {
+     "price": "US$250 / US$479 / US$648",
+     "spec": "獨立行情指南：Hamilton 992B 包金／鍍金 <b>最低／平均／最高</b>（⚠️ 直接開網站回 HTTP 523，此為搜尋結果摘要，未能原文核對）",
+     "source": "watch-prices.com（Vintage Watch Price Guide）2026-12-01"
+    },
+    {
+     "price": "US$280–450（≈HK$2,190–3,520）",
+     "spec": "<b>無虛估值</b>：私人對私人現實成交區間（行走正常、包金殼、面盤原裝對期、未洗油）—— 推算值，非成交紀錄",
+     "source": "無虛 2026-12-01（匯率 7.8324）"
+    }
+   ],
+   "checklist": [
+    "機芯金刻三行 <b>HAMILTON</b> / <b>WATCH CO.</b> / <b>U.S.A.</b> ✓",
+    "左中黑刻 <b>992 B</b> ✓",
+    "黑刻 <b>21</b>（石數）✓",
+    "下方細字 <b>ADJ. TEMP.</b> / <b>AND 6 POSITIONS</b> ✓ —— 與 PWDB「調 6 方位」一致",
+    "機芯序號 <b>C110065</b>（黑刻，放大 4–6 倍可讀）✓ —— 與 PWDB 記錄完全一致",
+    "夾板型式：<b>3/4 Plate</b> ✓",
+    "打磨：<b>波浪式 damascene</b> ✓",
+    "寶石托：<b>玫瑰金色 chaton</b>；螺絲<b>藍鋼</b> ✓",
+    "擺輪：<b>實心單金屬圈</b>（無切圈）✓ —— 與 992B 的 Aurium 擺輪相符",
+    "面盤簽 <b>HAMILTON</b> / <b>RAILWAY SPECIAL</b> ✓ —— 屬 992B 標準簽名，對期",
+    "面盤：<b>雙層凹心（double-sunk）</b>、重型 Gothic 粗黑數字、外圈每分鐘細字、紅色 5 分鐘數字、秒盤十字線 ✓",
+    "指標：<b>藍鋼</b>，時針匙形（spade）✓",
+    "未做 —— <b>底蓋內側廠印</b>（Hamilton 原廠 Model 型號／10K GOLD FILLED／Wadsworth／Star／Keystone）",
+    "未做 —— 面盤打斜側光（確認冇髮絲裂紋；琺瑯裂扣 20–30%）",
+    "未做 —— 槓桿校時機制測試（拉出錶冠再撥校時桿）",
+    "未做 —— 實測每日誤差、行走狀況",
+    "未做 —— 錶徑、重量"
+   ],
+   "tags": [
+    "Hamilton",
+    "992B",
+    "Railroad Grade",
+    "21 jewels",
+    "6 positions",
+    "鐵路錶",
+    "美國錶",
+    "Elinvar Extra",
+    "Aurium"
+   ],
+   "sources": [
+    "Pocket Watch Database 序號 C110065 — Hamilton / Grade 992B / Model 5 / 1945 / 16s / 21j / Openface / Lever / 3/4 Plate / 調溫度＋6 方位 / Railroad Grade: Yes / Run 24,700 / Grade-Model 總產 531,750 / 12 個月 −0.33%",
+    "機芯實物刻字（放大 4–6 倍讀）：HAMILTON WATCH CO. U.S.A. / 992 B / 21 / ADJ. TEMP. AND 6 POSITIONS / C110065",
+    "面盤實物（放大 3 倍）：HAMILTON / RAILWAY SPECIAL、重型 Gothic 粗黑數字、外圈每分鐘細字、紅色 5 分鐘數字、雙層凹心",
+    "Hamilton 992B 面盤簽名文獻：大部分 992B 面盤印「Hamilton Railway Special」（註冊商標）—— 對期依據",
+    "行情來源（2026-12-01 實查）：Pocket Watch Database Similar Watches For Sale（10 件）、eBay、Etsy、EveryWatch（Chrono24 成交）、Second Hand Horology、watch-prices.com",
+    "匯率：USD 1 = HKD 7.8324（frankfurter 2026-11-30 ／ open.er-api 2026-12-01，兩源一致）"
    ],
    "updated": "2026-12-01"
   },
