@@ -3,8 +3,8 @@
   "version": 1,
   "schema": "momo-collection/v1",
   "owner": "Vernon Kwok",
-  "updated": "2026-12-01",
-  "count": 12,
+  "updated": "2026-12-02",
+  "count": 13,
   "note": "只包含公開物品（真品 / 待確認）。仿真、假貨只存私人庫，永不在此檔出現。",
   "densities": [
    {
@@ -600,6 +600,167 @@
     "面盤實物（放大 3 倍）：HAMILTON / RAILWAY SPECIAL、重型 Gothic 粗黑數字、外圈每分鐘細字、紅色 5 分鐘數字、雙層凹心",
     "Hamilton 992B 面盤簽名文獻：大部分 992B 面盤印「Hamilton Railway Special」（註冊商標）—— 對期依據",
     "行情來源（2026-12-01 實查）：Pocket Watch Database Similar Watches For Sale（10 件）、eBay、Etsy、EveryWatch（Chrono24 成交）、Second Hand Horology、watch-prices.com",
+    "匯率：USD 1 = HKD 7.8324（frankfurter 2026-11-30 ／ open.er-api 2026-12-01，兩源一致）"
+   ],
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "watch-005",
+   "category": "watch",
+   "name": "Hamilton 992 · Model 2 · 21 石（1921）",
+   "name_en": "Hamilton Watch Co. Grade 992, Model 2, 16s 21-Jewel, 1921 - Script Dial, J. Boss 20-Year Gold Filled",
+   "era": "美國 · 鐵路錶黃金期（Lancaster, Pennsylvania）",
+   "year": "1921 年（Pocket Watch Database 依序號 1609105 推算）",
+   "issuer": "Hamilton Watch Co.，Lancaster, Pennsylvania — 原廠自製機芯；錶殼為 Keystone「J. Boss」20 年包金（珠寶商配殼）",
+   "authenticity": "pending",
+   "grade": "待收藏者確認 —— 面盤、機芯打磨、夾板、寶石托、面盤類型五項與 PWDB 的 992 Model 2 記錄相符；機芯序號仍待親眼核對，槓桿校時槽待確認",
+   "spec": {
+    "brand": "Hamilton Watch Co.，Lancaster, Pennsylvania（美國）",
+    "model": "Grade 992 · Model 2 · 16s · 機芯序號 1609105（依收藏者 PWDB 查詢；相片未能讀出）",
+    "movement": "21 石（Ruby & Sapphire）· 金螺絲固定寶石托 Gold Settings (Screw-Set) · 槓桿校時 Lever · 3/4 夾板 · 雙層滾輪 Double Roller · Going 發條鼓 · 金中心輪 · Reed 調速器 · Breguet 游絲 · 藍寶石擒縱瓦 · 調溫度＋5 方位＋等時性 · 鎳打磨 2nd Pattern（直條 Bar）",
+    "case_no": "",
+    "year_make": "1921（本批 15,000 隻；該級／型號 175 批中第 106 批；該級／型號總產 447,200 隻）",
+    "case_mm": null,
+    "material": "Keystone「J. Boss」20 年包金（gold filled，玫瑰金色調），底蓋內側印 GUARANTEED / J. BOSS / 20 YEARS；錶殼弓耳為橫條跨冠 bar-over-crown（BOC）",
+    "originality": "機芯：與 1921 年 992 Model 2 規格相符 —— 直條紋打磨、3/4 夾板、鎳、Breguet 游絲、5 方位、槓桿校時。面盤：手寫體 Hamilton 簽名＋雙層凹心＋襯線阿拉伯數字＋紅色 5 分鐘數字，依 1917 年 Hamilton 零件目錄手寫體為當年標準，對期。錶殼：Keystone J. Boss 20 年包金，Hamilton 1924 年前全部由珠寶商配殼，對期。未影到槓桿校時槽。",
+    "service_log": "未洗油；行走狀況及每日誤差未測"
+   },
+   "photos": [
+    "watch-hamilton992-1921-1-faecac.webp",
+    "watch-hamilton992-1921-2-d2e2b7.webp"
+   ],
+   "photo_sides": [
+    "正面（面盤）",
+    "機芯（開底）"
+   ],
+   "notes_public": "<b>Grade 992 —— Hamilton 史上最暢銷嘅鐵路錶機芯，1921 年製。</b>序號 <b>1609105</b>，屬 1921 年本批 <b>15,000 隻</b>；該級／型號 175 批中第 <b>106</b> 批。<br><br><b>Railroad Grade: Yes（正式鐵路認可）</b> —— 條件齊全：<b>槓桿校時 Lever</b>、調溫度＋<b>5 方位</b>＋等時性、21 石（Ruby &amp; Sapphire）、金螺絲固定寶石托、雙層滾輪 Double Roller、金中心輪、Reed 調速器、Breguet 游絲。<br><br><b>官方容差（PWDB 記錄）</b>：盤上／盤下 ±6 秒；5 方位 ±10 秒；溫度 ±6 秒；總平均 +3～6 秒／日。<br><br><b>✅ 手寫體面盤係對期嘅 —— 唔係換過</b>。面盤簽 <b>Hamilton</b>（Formal Script 手寫體）。依 NAWCC（美國全國鐘錶收藏家協會）論壇嘅研究：<b>1917 年 Hamilton 零件目錄裡面全部面盤都係手寫體簽名</b>，而粗體 Block 簽名要到 <b>約 1919 年</b>才開始出現 —— 所以 1921 年嘅 992 配手寫體面盤完全合理，正正在交接期。面盤為 <b>雙層凹心（Double-Sunk）</b> 瓷面，華麗襯線粗黑阿拉伯數字，外圈 5 分鐘位印紅色數字（已褪成粉紅），6 點位小秒盤 —— 與 PWDB「標準面盤類型：Double-Sunk」相符。<br><br><b>⚠️ 錶殼</b>：底蓋內側印 <b>GUARANTEED ／ J. BOSS ／ 20 YEARS</b>。J. Boss 係 <b>Keystone Watch Case Co.</b> 嘅包金品牌 —— 即係 <b>20 年包金（gold filled）</b>，唔係實金。呢個係<b>正常</b>嘅：Hamilton 1924 年才開始提供原廠裝殼，之前全部係淨機芯賣出、由珠寶商配殼，所以 1921 年嘅錶配 Keystone 殼完全對期。殼型為 <b>橫條跨冠（bar-over-crown，BOC）</b>，玫瑰金色調。<br><br><b>⚠️ 仍未證實（待收藏者親眼確認）</b>：①<b>機芯上嘅序號</b> —— 相片解像度不足，現時嘅序號 1609105 係採用收藏者嘅 PWDB 查詢結果；②<b>槓桿校時槽</b> —— 992 係 Lever Set，錶殼邊 1–2 點位應該有拉桿槽，相片角度見唔到；③錶徑、重量未量；④行走狀況及每日誤差未測。<br><br><b>與本收藏另一件 watch-003 嘅關係</b>：兩件都係 Grade 992 Model 2（同級同款）—— watch-003 係 1923 年序號 1640864、銀白色殼、面盤簽 Railway Special（屬 992B 期簽名，年代不符，存疑）；本件係 1921 年、玫瑰金包金殼、面盤手寫體（對期）。<b>本件原裝度較高。</b>",
+   "history": [
+    "Hamilton Watch Co. 1892 年喺 Pennsylvania 州 Lancaster 成立，由 Keystone Standard Watch Co. 同 Aurora Watch Co. 合組而成。",
+    "1903 年推出 Grade 992：16 size、open face、21 石、調 5 方位 —— 配合鐵路由 18 size 轉向 16 size 嘅趨勢。",
+    "1921 年出廠（序號 1609105），屬本批 15,000 隻，該級／型號 175 批中第 106 批。",
+    "1924 年起 Hamilton 開始提供原廠裝殼；此前多數係淨機芯賣出，由珠寶商配 Keystone／Wadsworth／Star 等殼。",
+    "1920 年代 Hamilton 面盤簽名由手寫體（Formal Script）逐步轉為粗體（Block）—— 粗體約 1919 年起出現，1921 年為交接期。",
+    "1931 年 Hamilton 引入 Elinvar 游絲，992 改為 992E；1940 年再改 992B（Elinvar Extra＋Aurium 擺輪、調 6 方位、C 字頭序號）。",
+    "992 生產至 1930 年代初，該級／型號累計 447,200 隻，係 Hamilton 最暢銷嘅鐵路級機芯。",
+    "PWDB Value Guide：12 個月變化 0.00%；本批 15,000 隻中公開登記存活 105 隻（0.70%）（2026-12-01 查閱）。"
+   ],
+   "varieties": [],
+   "market": [
+    {
+     "price": "US$450",
+     "spec": "1920 Hamilton 21J Grade 992、25 年包金、已洗油 —— 年份最接近本件（差一年）",
+     "source": "Pocket Watch Database Similar Watches For Sale 2026-12-01 實查"
+    },
+    {
+     "price": "US$399",
+     "spec": "1912 Hamilton 16S 21J Grade 992、行走正常",
+     "source": "Pocket Watch Database / eBay 2026-12-01"
+    },
+    {
+     "price": "US$522.45",
+     "spec": "1917 Hamilton 992 Model 2、10K 包金殼",
+     "source": "Pocket Watch Database / eBay 2026-12-01"
+    },
+    {
+     "price": "US$549.99",
+     "spec": "1913 Hamilton 16S 21J 992L 鐵路級",
+     "source": "Pocket Watch Database / eBay 2026-12-01"
+    },
+    {
+     "price": "US$569.95",
+     "spec": "1930 Hamilton 21J 16S Grade 992 Model 2 鐵路級",
+     "source": "Pocket Watch Database / eBay 2026-12-01"
+    },
+    {
+     "price": "US$595.00",
+     "spec": "1923 Hamilton 鐵路級 992 21J 包金、調 5 方位、行走",
+     "source": "Pocket Watch Database / eBay 2026-12-01"
+    },
+    {
+     "price": "US$699.00",
+     "spec": "1928 Hamilton Grade 992 16S 14K 包金 BOC（橫條跨冠，同本件殼型一樣）",
+     "source": "Pocket Watch Database / eBay 2026-12-01"
+    },
+    {
+     "price": "US$712.45",
+     "spec": "1915 Hamilton 21J 992 Model 2 透明底蓋（透明底加價，非本件）",
+     "source": "Pocket Watch Database / eBay 2026-12-01"
+    },
+    {
+     "price": "US$712.45",
+     "spec": "1918 Hamilton 21J 992 Model 2 透明底蓋（非本件）",
+     "source": "Pocket Watch Database / eBay 2026-12-01"
+    },
+    {
+     "price": "US$9,495",
+     "spec": "1913 Hamilton 992 實金 18K、126.6g（實金殼，唔可參考）",
+     "source": "Pocket Watch Database / eBay 2026-12-01"
+    },
+    {
+     "price": "US$345",
+     "spec": "Hamilton 992 16s 21J Model 2 調 5 方位、20 年包金、行走",
+     "source": "eBay 2026-12-01"
+    },
+    {
+     "price": "0.00%（12 個月）",
+     "spec": "PWDB Value Guide：992 級 12 個月價格變化 —— 持平，冇炒作空間",
+     "source": "Pocket Watch Database 2026-12-01"
+    },
+    {
+     "price": "存活 105 / 15,000（0.70%）",
+     "spec": "PWDB 公開登記：本批 15,000 隻中只有 105 隻公開登記",
+     "source": "Pocket Watch Database Population Registry 2026-12-01"
+    },
+    {
+     "price": "US$290–470（≈HK$2,270–3,680）",
+     "spec": "無虛估值：私人對私人現實成交區間（行走正常、包金完好、瓷面無裂、未洗油）—— 推算值，非成交紀錄",
+     "source": "無虛 2026-12-01（匯率 7.8324）"
+    }
+   ],
+   "checklist": [
+    "面盤簽 <b>Hamilton</b>（Formal Script 手寫體）✓ —— 依 1917 年 Hamilton 零件目錄，手寫體係當年標準，對期",
+    "面盤：<b>雙層凹心（Double-Sunk）</b> 瓷面 ✓ —— 與 PWDB「標準面盤類型」相符",
+    "時標：華麗襯線粗黑阿拉伯數字 ✓",
+    "分鐘圈：5 分鐘位紅色數字（已褪成粉紅）✓",
+    "秒盤：6 點位小秒盤，10/20/30/40/50/60 ＋ 十字線 ✓",
+    "指針：<b>匙形（spade）</b>時針、長尖分針 ✓",
+    "機芯：<b>3/4 夾板</b> ✓",
+    "打磨：<b>直條紋（Bar / 2nd Pattern）damascene</b> ✓ —— 與 PWDB「Finish Pattern: 2nd Pattern (Bar)」相符",
+    "機芯顏色：<b>鎳（Nickel）</b> ✓",
+    "兩個大型銑紋輪（發條輪＋上鏈輪）✓",
+    "寶石托：<b>金色螺絲固定（Gold Settings, Screw-Set）</b> ✓ —— 與 PWDB 相符",
+    "底蓋內側印：<b>GUARANTEED ／ J. BOSS ／ 20 YEARS</b> ✓ —— Keystone 20 年包金",
+    "錶殼弓耳：<b>橫條跨冠（bar-over-crown）</b> ✓",
+    "序號 <b>1609105</b>（依收藏者 PWDB 查詢）→ Grade 992 / Model 2 / 1921 / 21 石 / 5 方位 / Railroad Grade: Yes",
+    "未做 —— <b>親眼核對機芯上的序號</b>（相片解像度不足，未能從相片讀出）",
+    "未做 —— <b>槓桿校時槽</b>（992 係 Lever Set，殼邊 1–2 點位應有拉桿；相片角度見唔到）",
+    "未做 —— 底蓋 J. BOSS 中間一行（相片有失焦，建議打斜光重拍確認）",
+    "未做 —— 面盤打斜側光（確認冇髮絲裂紋；瓷面裂扣 20–30%）",
+    "未做 —— 行走狀況、每日誤差、洗油紀錄",
+    "未做 —— 錶徑、重量"
+   ],
+   "tags": [
+    "Hamilton",
+    "992",
+    "Model 2",
+    "Railroad Grade",
+    "21 jewels",
+    "5 positions",
+    "鐵路錶",
+    "美國錶",
+    "手寫體面盤",
+    "J. Boss",
+    "Keystone",
+    "包金"
+   ],
+   "sources": [
+    "Pocket Watch Database 序號 1609105 — Hamilton / Grade 992 / Model 2 / 1921 / 16s / 21j / Openface / Nickel / 2nd Pattern (Bar) / Lever / 3/4 Plate / Double Roller / Breguet 游絲 / Reed 調速器 / 金中心輪 / 標準面盤 Double-Sunk / 調溫度＋5 方位＋等時性 / Railroad Grade: Yes / Run 15,000 / Grade-Model 總產 447,200 / 12 個月 0.00% / 存活 105-15,000（0.70%）",
+    "Pocket Watch Database Similar Watches For Sale — Grade 992 十個實盤（2026-12-01 實查）",
+    "NAWCC（美國全國鐘錶收藏家協會）論壇 Hamilton Dial signatures...how accurate? — 1917 年 Hamilton 零件目錄全部面盤為手寫體；粗體簽名約 1919 年起出現",
+    "實物底蓋內側刻印（放大 12 倍讀）：GUARANTEED / J. BOSS / 20 YEARS — Keystone Watch Case Co. 包金品牌",
+    "實物面盤（放大 6 倍）：Hamilton 手寫體簽名、雙層凹心、襯線阿拉伯數字、紅色 5 分鐘數字、6 點位小秒盤",
+    "實物機芯（左右半部分別放大 5 倍＋銳化）：3/4 夾板、直條紋 damascene、鎳色、兩個大型銑紋輪、金色寶石托螺絲",
+    "行情來源（2026-12-01 實查）：Pocket Watch Database Similar Watches For Sale、eBay",
     "匯率：USD 1 = HKD 7.8324（frankfurter 2026-11-30 ／ open.er-api 2026-12-01，兩源一致）"
    ],
    "updated": "2026-12-01"
