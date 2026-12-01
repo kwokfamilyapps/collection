@@ -299,6 +299,8 @@ function renderItem(id){
   var cat=catInfo(it.category);
   /* 用分類自己嘅欄位定義去排（自訂分類都自動適用） */
   (cat.fields||[]).forEach(function(f){
+    /* 🔒 私人欄位：公開頁永不顯示。先標記 seenK，免得下面補漏 loop 用 raw key 印出嚟 */
+    if(f.private){ seenK[f.k]=1; return; }
     var v=s[f.k];
     if(v===undefined||v===null||v==="") return;
     seenK[f.k]=1;
