@@ -3,8 +3,8 @@
   "version": 1,
   "schema": "momo-collection/v1",
   "owner": "Vernon Kwok",
-  "updated": "2026-11-11",
-  "count": 8,
+  "updated": "2026-12-01",
+  "count": 9,
   "note": "只包含公開物品（真品 / 待確認）。仿真、假貨只存私人庫，永不在此檔出現。",
   "densities": [
    {
@@ -40,6 +40,191 @@
   ]
  },
  "items": [
+  {
+   "id": "watch-001",
+   "category": "watch",
+   "name": "Waltham Vanguard · Model 1899 · 23 石（1902）",
+   "name_en": "Waltham Vanguard 23-Jewel 16-Size Model 1899, circa 1902",
+   "era": "美國 · 鐵路時代（Railroad Era）",
+   "year": "1902 年（Pocket Watch Database 依序號 12013737 推算）",
+   "issuer": "American Waltham Watch Co.（麻省 Waltham）",
+   "authenticity": "pending",
+   "grade": "待收藏者確認 — 相片見未洗油、殼身有細花",
+   "spec": {
+    "brand": "Waltham（American Waltham Watch Co.，麻省 Waltham）",
+    "model": "Vanguard · Model 1899 · 16s · 機芯序號 12013737",
+    "movement": "23 石 · 槓桿校時 Lever set · 調溫度＋5 方位 · 橋式夾板 Center bridge · Church 1892 微調 · Breguet 游絲 · 鎳打磨 damascene",
+    "case_no": "",
+    "year_make": "1902（本批 500 隻；該級／型號 88 批中第 22 批）",
+    "case_mm": null,
+    "material": "銀白色基材（鎳／silveroid 一類），疑非包金 — 待睇底蓋內側廠印確認",
+    "originality": "待確認 —— 機芯金刻字與 PWDB 官方參考機芯（16178417）逐字相符；面盤為 Waltham 紅色 5 分鐘刻度鐵路面盤；錶殼疑似後配，未見底蓋內側",
+    "service_log": "未洗油（相片見螺絲及夾板有綠色氧化痕）；行走精度待測"
+   },
+   "photos": [
+    "watch-vanguard-1-412373.webp",
+    "watch-vanguard-2-aa06be.webp"
+   ],
+   "photo_sides": [
+    "正面（面盤）",
+    "機芯（開底）"
+   ],
+   "notes_public": "<b>級別定位</b>：Vanguard 係 Waltham 16 尺寸系列嘅<b>旗艦鐵路級</b>，19 至 23 石，全部調溫度＋5 方位。本件 23 石，即係呢條線嘅最高配置。<br><br><b>鐵路級三大硬指標</b>：槓桿校時（防意外撥針）、調 5 個方位、至少 17 石 —— 本件全部符合。<br><br><b>核對結果（由無虛做，收藏者未確認，僅供參考）</b>：用 Pocket Watch Database 官方 Waltham Vanguard 16s Model 1899 參考機芯相逐字比對，機芯金刻字全部位置、字體、顏色相符（詳見下面「真偽檢查清單」）。<br><br><b>規格待量</b>：錶徑（mm）未量，唔填。<br><br><b>相片</b>：正面面盤、機芯開底，2026-12-01。",
+   "history": [
+    "1899 年 Waltham 推出 16 尺寸 Model 1899，成為美國鐵路錶最流行嘅機芯型號之一。",
+    "Vanguard 係 Waltham 16 尺寸旗艦鐵路級；RailsWest 載 Vanguard 由 19 石至 23 石，全部調溫度＋5 方位。",
+    "1902 年本機芯（序號 12013737）出廠，屬該級／型號 88 批中第 22 批，本批 500 隻；級／型號累計 36,109 隻。",
+    "美國鐵路錶三大硬指標：槓桿校時（防意外撥針）、調 5 方位、至少 17 石 —— 本件全部符合，且達 23 石。",
+    "Pocket Watch Database 該批次（500 隻）全球只登記 15 隻，佔 3.00% —— 同批存世量少。",
+    "PWDB 估值指南：此級別 12 個月變化 +10.07%，資料覆蓋度「充足」。",
+    "面盤外圈紅色 5 分鐘數字（marginal minute）係鐵路服務標準配置，收藏界慣稱「Montgomery 式」。"
+   ],
+   "varieties": [],
+   "market": [
+    {
+     "price": "US$339（≈HK$2,655）",
+     "spec": "1914 Waltham Vanguard 23J 16s、鎳殼、調 5 方位、行走正常（最貼近同款）",
+     "source": "Etsy 掛牌 2026-11-30"
+    },
+    {
+     "price": "US$295",
+     "spec": "Waltham 1892 Vanguard 23J 鐵路錶，面盤一條髮絲 — 已成交",
+     "source": "eBay 成交紀錄"
+    },
+    {
+     "price": "US$450 / 465 / 485.87 / 524",
+     "spec": "Vanguard 23J 16s Model 1899 在售（其中一隻已洗油 serviced）",
+     "source": "eBay 2026-11-30"
+    },
+    {
+     "price": "US$995",
+     "spec": "10K 包金＋上鏈指示器，行走正常",
+     "source": "eBay 2026-11-30"
+    },
+    {
+     "price": "US$900（最高出價）",
+     "spec": "Vanguard 23J 16s 包金 swing-out 殼，有上鏈指示器 — 已成交",
+     "source": "Jones & Horan 拍賣"
+    },
+    {
+     "price": "US$1,000–1,300（估價）",
+     "spec": "Vanguard 23J，三層凹面面盤，有上鏈指示器",
+     "source": "Jones & Horan 目錄"
+    },
+    {
+     "price": "US$1,100",
+     "spec": "零售 — Vanguard 23J、槓桿校時 5 方位、金雕花殼、Montgomery 式面盤",
+     "source": "PM Time Service"
+    },
+    {
+     "price": "US$1,675",
+     "spec": "零售 — Vanguard 23J、6 方位、Up/Down 上鏈指示器",
+     "source": "PM Time Service"
+    },
+    {
+     "price": "HK$2,200–3,500",
+     "spec": "綜合估值（現狀、行走正常、鎳殼、未洗油）— 無虛推算，非成交紀錄",
+     "source": "無虛 2026-12-01"
+    }
+   ],
+   "checklist": [
+    "機芯頂部金刻 <b>12013737</b> —— 與 PWDB 記錄一致 ✓",
+    "金刻 <b>23 JEWELS</b> ✓",
+    "金刻 <b>ADJUSTED</b> ✓",
+    "金刻 <b>5 POSITIONS</b> ✓",
+    "哥德體金 script <b>Vanguard</b> ✓",
+    "哥德體金 script <b>Waltham, Mass.</b> ✓",
+    "多一個 <b>PATENTED</b> —— PWDB 官方參考相（16178417）冇，屬批次差異，唔算可疑",
+    "寶石托：5 粒玫瑰金 chaton，款式與參考相相同 ✓",
+    "打磨：波浪＋直紋 damascene，與參考相一致 ✓",
+    "微調：<b>Church 1892</b> 星形微調器 ✓",
+    "未做 —— <b>底蓋內側廠印</b>（確認錶殼是否原裝、咩材質、有冇鐵路督察刻記）",
+    "未做 —— 擺輪／游絲正面打斜光照（確認完整、游絲冇纏、冇鏽）",
+    "未做 —— 面盤打斜側光（確認冇髮絲裂紋；琺瑯裂扣 20–30%）",
+    "未做 —— 實測每日誤差、行走狀況"
+   ],
+   "tags": [
+    "Waltham",
+    "Vanguard",
+    "鐵路錶",
+    "railroad grade",
+    "23 jewels",
+    "Model 1899",
+    "美國錶"
+   ],
+   "sources": [
+    "Pocket Watch Database 序號 12013737 — Vanguard / Model 1899 / 1902 / 16s / 23j / Lever / Bridge Plate Center / Church 1892 / Breguet / 調 5 方位 / Run 500 / Grade-Model 總產 36,109 / Registry 15 隻 3.00% / 12 個月估值 +10.07%",
+    "Pocket Watch Database 官方參考機芯相 — Waltham Vanguard 16s Model 1899，序號 16178417（用嚟逐字核對金刻字）",
+    "RailsWest.com — American Waltham Watch Co.：Vanguard 19–23 石，調溫度＋5 方位",
+    "Barry S. Goldberg《Waltham Grades》— 各級別規格對照",
+    "The Pocket Watch Guy《Waltham Pocket Watch Collector's Guide》— Vanguard 係旗艦、Crescent St. 係主力",
+    "行情來源（2026-11-30 實查）：Etsy、eBay、Jones & Horan、PM Time Service",
+    "機芯實物金刻字（放大 5–7 倍讀）：12013737 / 23 JEWELS / ADJUSTED / 5 POSITIONS / PATENTED / Vanguard / Waltham, Mass."
+   ],
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "agarwood-001",
+   "category": "c_沉香_x1",
+   "name": "汶萊沉香手串",
+   "name_en": "Brunei Agarwood Bracelet (cultivated)",
+   "era": "現代 · 人工種植",
+   "year": "2026 年 7 月 6 日入手",
+   "issuer": "",
+   "authenticity": "genuine",
+   "grade": "沉水級（2026-11-01 自行複測確認）· 人工種植",
+   "spec": {
+    "locality": "汶萊（星洲系）",
+    "variety": "汶萊沉香 · 人工種植",
+    "resin_level": "沉水級 — 2026-11-01 自行複測：清水**全沉**",
+    "density_note": "已確認：清水全沉（沉水級）",
+    "scent": "常溫：淡淡乳香｜搓熱：藥味｜尾韻：鼻喉涼氣（薄荷感）",
+    "oil_line": "未檢視 —— 需 10x 放大鏡（汶萊貨油脂多呈片狀，非一絲絲）",
+    "weight_g": null,
+    "size_cm": null,
+    "year_make": "2026-07-06 入手",
+    "bead_mm": null,
+    "bead_count": null
+   },
+   "photos": [],
+   "notes_public": "人工種植汶萊沉香手串。入手初期珠面經拋光、幾乎無味；佩戴約一個月後開始出淡淡乳香；搓熱後有藥味，鼻喉出現涼氣。屬「先淡後香」嘅養香走向 —— 同化學注油假貨「一入手好香、之後越戴越淡」剛好相反。2026-11-01 自行複測：清水全沉，確認沉水級。仍待：自然光相片、10x 油脂線檢視。",
+   "history": [
+    "汶萊屬星洲系，標準香韻次序：常溫乳香（前調）→ 搓熱藥味（中調）→ 鼻喉涼氣（尾韻）。",
+    "人工種植沉水級手串市場區間約 HK$300–1,500（12 mm × 17 粒計）；野生老料同尺寸由 HK$15,000 起，差距主要係油脂密度同香韻層次。",
+    "真沉香保養核心：體溫同皮膚油脂係最好嘅養護劑；唔好掂化學清潔劑、香水、汗水長時間浸泡、暴曬。"
+   ],
+   "market": [
+    {
+     "price": "HK$300 – 1,500",
+     "spec": "人工種植 · 沉水級 · 12 mm × 17 粒",
+     "source": "香港香商行情區間（agarwood-maintenance 記錄）"
+    },
+    {
+     "price": "HK$15,000 – 40,000+",
+     "spec": "野生老料 · 同尺寸級別",
+     "source": "同上（對照級別，非本件）"
+    }
+   ],
+   "checklist": [
+    "✅ 沉水複測（2026-11-01）：清水全沉 —— 已完成。",
+    "10x 放大鏡睇油脂線：汶萊貨係<b>片狀</b>分布；一絲絲排得好齊反而要疑人工畫線。",
+    "密封袋 2–3 日唔戴，再戴返上手 —— 乳香應該更集中（證明香氣由珠本身發出，唔係環境吸附）。",
+    "量珠徑（mm）＋珠數＋總重（g），交俾我計密度，可以反推油脂含量級別。",
+    "補一張自然光正面相：我做 L1 視覺層（毛孔、油線、顏色深淺）並存檔。"
+   ],
+   "tags": [
+    "沉香",
+    "手串",
+    "汶萊",
+    "人工種植",
+    "沉水級"
+   ],
+   "sources": [
+    "agarwood-maintenance（汶萊沉香鑑別指標 · 養出味現象）",
+    "香港香商行情區間（人工種植 vs 野生老料）"
+   ],
+   "updated": "2026-11-01"
+  },
   {
    "id": "coin-001",
    "category": "coin",
@@ -798,68 +983,6 @@
    "updated": "2026-11-11",
    "year": "待確認（北宋 960–1127 區間；若為元豐 1078–1085、元祐 1086–1094 等）",
    "grade": "待評（鐵質銹蝕明顯）"
-  },
-  {
-   "id": "agarwood-001",
-   "category": "c_沉香_x1",
-   "name": "汶萊沉香手串",
-   "name_en": "Brunei Agarwood Bracelet (cultivated)",
-   "era": "現代 · 人工種植",
-   "year": "2026 年 7 月 6 日入手",
-   "issuer": "",
-   "authenticity": "genuine",
-   "grade": "沉水級（2026-11-01 自行複測確認）· 人工種植",
-   "spec": {
-    "locality": "汶萊（星洲系）",
-    "variety": "汶萊沉香 · 人工種植",
-    "resin_level": "沉水級 — 2026-11-01 自行複測：清水**全沉**",
-    "density_note": "已確認：清水全沉（沉水級）",
-    "scent": "常溫：淡淡乳香｜搓熱：藥味｜尾韻：鼻喉涼氣（薄荷感）",
-    "oil_line": "未檢視 —— 需 10x 放大鏡（汶萊貨油脂多呈片狀，非一絲絲）",
-    "weight_g": null,
-    "size_cm": null,
-    "year_make": "2026-07-06 入手",
-    "bead_mm": null,
-    "bead_count": null
-   },
-   "photos": [],
-   "notes_public": "人工種植汶萊沉香手串。入手初期珠面經拋光、幾乎無味；佩戴約一個月後開始出淡淡乳香；搓熱後有藥味，鼻喉出現涼氣。屬「先淡後香」嘅養香走向 —— 同化學注油假貨「一入手好香、之後越戴越淡」剛好相反。2026-11-01 自行複測：清水全沉，確認沉水級。仍待：自然光相片、10x 油脂線檢視。",
-   "history": [
-    "汶萊屬星洲系，標準香韻次序：常溫乳香（前調）→ 搓熱藥味（中調）→ 鼻喉涼氣（尾韻）。",
-    "人工種植沉水級手串市場區間約 HK$300–1,500（12 mm × 17 粒計）；野生老料同尺寸由 HK$15,000 起，差距主要係油脂密度同香韻層次。",
-    "真沉香保養核心：體溫同皮膚油脂係最好嘅養護劑；唔好掂化學清潔劑、香水、汗水長時間浸泡、暴曬。"
-   ],
-   "market": [
-    {
-     "price": "HK$300 – 1,500",
-     "spec": "人工種植 · 沉水級 · 12 mm × 17 粒",
-     "source": "香港香商行情區間（agarwood-maintenance 記錄）"
-    },
-    {
-     "price": "HK$15,000 – 40,000+",
-     "spec": "野生老料 · 同尺寸級別",
-     "source": "同上（對照級別，非本件）"
-    }
-   ],
-   "checklist": [
-    "✅ 沉水複測（2026-11-01）：清水全沉 —— 已完成。",
-    "10x 放大鏡睇油脂線：汶萊貨係<b>片狀</b>分布；一絲絲排得好齊反而要疑人工畫線。",
-    "密封袋 2–3 日唔戴，再戴返上手 —— 乳香應該更集中（證明香氣由珠本身發出，唔係環境吸附）。",
-    "量珠徑（mm）＋珠數＋總重（g），交俾我計密度，可以反推油脂含量級別。",
-    "補一張自然光正面相：我做 L1 視覺層（毛孔、油線、顏色深淺）並存檔。"
-   ],
-   "tags": [
-    "沉香",
-    "手串",
-    "汶萊",
-    "人工種植",
-    "沉水級"
-   ],
-   "sources": [
-    "agarwood-maintenance（汶萊沉香鑑別指標 · 養出味現象）",
-    "香港香商行情區間（人工種植 vs 野生老料）"
-   ],
-   "updated": "2026-11-01"
   }
  ]
 }
