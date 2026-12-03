@@ -3,7 +3,7 @@
   "version": 1,
   "schema": "momo-collection/v1",
   "owner": "Vernon Kwok",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "count": 14,
   "note": "只包含公開物品（真品 / 待確認）。仿真、假貨只存私人庫，永不在此檔出現。",
   "densities": [
@@ -774,7 +774,7 @@
    "year": "1903 年（Pocket Watch Database 依序號 193573 推算）",
    "issuer": "Hamilton Watch Co.，Lancaster, Pennsylvania — 原廠自製機芯；錶殼為珠寶商配殼（Hamilton 1924 年前不提供原廠裝殼）",
    "authenticity": "pending",
-   "grade": "待收藏者確認 —— 機芯刻字、打磨、夾板、寶石托、面盤佈局與 PWDB 的 925 Model 2 記錄全部相符；序號 193573 已列於 PWDB 登記表並標示 reported as accurate。錶殼材質、前蓋、行走狀況仍未確認。",
+   "grade": "待收藏者確認 —— 機芯刻字、打磨、夾板、寶石托、面盤佈局與 PWDB 的 925 Model 2 記錄全部相符；序號 193573 已列於 PWDB 登記表並標示 reported as accurate。行走已確認正常（收藏者 2026-12-03）；錶殼材質、前蓋仍未確認。",
    "spec": {
     "brand": "Hamilton Watch Co.，Lancaster, Pennsylvania（美國）",
     "model": "Grade 925 · Model 2 · 18s · 機芯序號 193573（相片讀出 + PWDB 核對）",
@@ -784,7 +784,7 @@
     "case_mm": null,
     "material": "待確認 —— 相片呈暖金色帶銅調，未影到內蓋 hallmark（要睇 FAHYS / KEYSTONE / 14K / GOLD FILLED / WARRANTED 20 YEARS 等字）；未確認係實金、包金或鎳",
     "originality": "機芯：與 1903 年 925 Model 2 規格相符（17 石、鎳、全夾板、Goldthwait、Breguet、Lever）。面盤：手寫體 Hamilton + 粗體哥德式數字 + 紅色 5 分鐘數字 + 6 點小秒，屬標準獵錶面盤佈局（錶冠 3 點、小秒 6 點），對期、非 conversion dial。指針：Hamilton crescent 款（110 號料件）。錶殼：珠寶商配殼（Hamilton 1924 年前慣例），對期；材質待確認。",
-    "service_log": "未洗油；行走狀況及每日誤差未測（收藏者未報）"
+    "service_log": "行走正常 —— 收藏者 2026-12-03 親口確認「喺行」；未洗油；每日誤差未測"
    },
    "photos": [
     "watch-hamilton925-1903-1-710ad2.webp",
@@ -794,7 +794,7 @@
     "機芯（開底）",
     "正面（面盤）"
    ],
-   "notes_public": "<b>Grade 925 —— Hamilton 早期 18 號「入門級」獵錶機芯，1903 年製。</b>機芯序號 <b>193573</b>（已由我逐位放大讀出，並與 PWDB 登記表交叉核對：該序號喺 Population Registry 標示為 <b>reported as accurate</b> ✓）。<br><br><b>本批資料</b>：1,000 隻；該級／型號（925 · Model 2）67 批中第 <b>22</b> 批；該級／型號總產量 <b>73,600 隻</b>（1899–1919）。本批登錄率 1.80%（1,000 隻中 18 隻已登記）。<br><br><b>規格（PWDB 序號 193573 直接對應，非推測）</b>：18 size（機芯直徑 44.87 mm，美國 18s 實測 1.800\" = 45.72 mm）· 17 石 · 鎳（Nickel）· 全夾板 Full Plate · 螺絲固定寶石托 Screw-Set · Goldthwait 調速器 · Breguet 游絲 · <b>Lever Set 撥桿調時</b> · <b>Hunting 獵錶配置</b>。<br><br><b>⚠️ Adjusted：No（冇調校）｜Railroad Grade：No（唔係鐵路錶）</b> —— 呢兩項最重要。Grade 925 屬 Hamilton 18 號入門級，冇做溫度／方位調校，亦無鐵路認可。同廠鐵路級係 940（18s）同 992（16s），價位同收藏地位高一截。<br><br><b>✅ 面盤配置正確，唔係改裝</b>：面盤小秒盤喺 <b>6 點</b>、錶冠喺 <b>3 點</b>（以面盤 12 字為上）。美國獵錶（hunter）機芯嘅標準佈局就係「錶冠 3 點、小秒 6 點」，因為獵錶機芯嘅四番車（秒針輪）同柄軸成 90 度。只有「conversion dial 改裝面盤」才會把小秒放去 3 點 —— 本件<b>唔係</b>改裝面盤。依據：NAWCC 論壇技術討論 + Pocketwatch 101 + PWDB《Movement &amp; Case Configurations》參考頁。<br><br><b>面盤</b>：手寫體 <b>Hamilton</b> 簽名；粗體哥德式阿拉伯數字 1–12；外圈紅色 5 分鐘數字（已褪成粉紅）；黑色 5 分鐘棒狀刻度 + 細分刻度；6 點小秒盤（10/20/30/40/50/60 + 十字線）；指針為 Hamilton <b>crescent</b> 款（零件目錄 110 號，924–941 各級通用）。面盤<b>冇髮絲裂、冇崩瓷</b>。<br><br><b>機芯外觀</b>：蝸形／波紋 damascene 打磨；刻字 <b>Hamilton. / Watch Co. / Lancaster, Pa.</b>（早期哥德黑體）＋ <b>17 JEWELS</b> ＋ <b>SAFETY PINION</b> 盾形刻牌 ＋ PAT 專利方框。螺絲齊全、有正常使用痕，<b>冇明顯銹蝕</b>。<br><br><b>⚠️ 未確認（需收藏者補資料，我唔會代估）</b>：①<b>錶殼材質</b> —— 相片只見暖金色帶銅調，<b>未影到內蓋 hallmark</b>（要睇 FAHYS / KEYSTONE / 14K / GOLD FILLED / WARRANTED 20 YEARS 等字）；呢一項決定價差可達 10 倍。②<b>有冇前蓋（hunter 蓋）</b> —— 相片角度見唔到鉸位同前蓋，未能確認係原裝獵殼定 open-face 殼配獵機芯。③錶徑、重量未量。④<b>行走狀況及每日誤差未測</b>。<br><br><b>市場定位</b>：真古董、原裝度高、狀態老實，但<b>唔係投資級</b>。18 號大身喺亞洲市場需求弱（16 號為主流）。參考同級 18s 17 石 Hamilton 嘅實際掛牌價見「市場價紀錄」欄。",
+   "notes_public": "<b>Grade 925 —— Hamilton 早期 18 號「入門級」獵錶機芯，1903 年製。</b>機芯序號 <b>193573</b>（已由我逐位放大讀出，並與 PWDB 登記表交叉核對：該序號喺 Population Registry 標示為 <b>reported as accurate</b> ✓）。<br><br><b>本批資料</b>：1,000 隻；該級／型號（925 · Model 2）67 批中第 <b>22</b> 批；該級／型號總產量 <b>73,600 隻</b>（1899–1919）。本批登錄率 1.80%（1,000 隻中 18 隻已登記）。<br><br><b>規格（PWDB 序號 193573 直接對應，非推測）</b>：18 size（機芯直徑 44.87 mm，美國 18s 實測 1.800\" = 45.72 mm）· 17 石 · 鎳（Nickel）· 全夾板 Full Plate · 螺絲固定寶石托 Screw-Set · Goldthwait 調速器 · Breguet 游絲 · <b>Lever Set 撥桿調時</b> · <b>Hunting 獵錶配置</b>。<br><br><b>⚠️ Adjusted：No（冇調校）｜Railroad Grade：No（唔係鐵路錶）</b> —— 呢兩項最重要。Grade 925 屬 Hamilton 18 號入門級，冇做溫度／方位調校，亦無鐵路認可。同廠鐵路級係 940（18s）同 992（16s），價位同收藏地位高一截。<br><br><b>✅ 面盤配置正確，唔係改裝</b>：面盤小秒盤喺 <b>6 點</b>、錶冠喺 <b>3 點</b>（以面盤 12 字為上）。美國獵錶（hunter）機芯嘅標準佈局就係「錶冠 3 點、小秒 6 點」，因為獵錶機芯嘅四番車（秒針輪）同柄軸成 90 度。只有「conversion dial 改裝面盤」才會把小秒放去 3 點 —— 本件<b>唔係</b>改裝面盤。依據：NAWCC 論壇技術討論 + Pocketwatch 101 + PWDB《Movement &amp; Case Configurations》參考頁。<br><br><b>面盤</b>：手寫體 <b>Hamilton</b> 簽名；粗體哥德式阿拉伯數字 1–12；外圈紅色 5 分鐘數字（已褪成粉紅）；黑色 5 分鐘棒狀刻度 + 細分刻度；6 點小秒盤（10/20/30/40/50/60 + 十字線）；指針為 Hamilton <b>crescent</b> 款（零件目錄 110 號，924–941 各級通用）。面盤<b>冇髮絲裂、冇崩瓷</b>。<br><br><b>機芯外觀</b>：蝸形／波紋 damascene 打磨；刻字 <b>Hamilton. / Watch Co. / Lancaster, Pa.</b>（早期哥德黑體）＋ <b>17 JEWELS</b> ＋ <b>SAFETY PINION</b> 盾形刻牌 ＋ PAT 專利方框。螺絲齊全、有正常使用痕，<b>冇明顯銹蝕</b>。<br><br><b>⚠️ 未確認（需收藏者補資料，我唔會代估）</b>：①<b>錶殼材質</b> —— 相片只見暖金色帶銅調，<b>未影到內蓋 hallmark</b>（要睇 FAHYS / KEYSTONE / 14K / GOLD FILLED / WARRANTED 20 YEARS 等字）；呢一項決定價差可達 10 倍。②<b>有冇前蓋（hunter 蓋）</b> —— 相片角度見唔到鉸位同前蓋，未能確認係原裝獵殼定 open-face 殼配獵機芯。③錶徑、重量未量。④<b>每日誤差未測</b>（行走已由收藏者 2026-12-03 確認<b>正常、行得</b>；日差要另外計時）。<br><br><b>市場定位</b>：真古董、原裝度高、狀態老實，<b>行走正常</b>（2026-12-03 確認），但<b>唔係投資級</b>。18 號大身喺亞洲市場需求弱（16 號為主流）。參考同級 18s 17 石 Hamilton 嘅實際掛牌價見「市場價紀錄」欄。",
    "history": [
     "Hamilton Watch Co. 1892 年喺 Pennsylvania 州 Lancaster 成立，由 Keystone Standard Watch Co. 同 Aurora Watch Co. 合組而成。",
     "Grade 925 喺 1899 年推出，屬 Hamilton 18 號入門級機芯（17 石、無調校、無鐵路認可），生產至 1919 年，該級／型號總產 73,600 隻。",
@@ -805,6 +805,11 @@
    ],
    "varieties": [],
    "market": [
+    {
+     "price": "US$250–400",
+     "spec": "行走正常嘅 Grade 925 18s 17 石 —— 本件 2026-12-03 確認行走，落入此價位段（唔行嘅同款只值 US$100–150）",
+     "source": "依 eBay 2026-12-02 同款掛牌價歸類（非估算單一價）"
+    },
     {
      "price": "US$576",
      "spec": "Hamilton 18S Grade 925 Hunting，已保養、行得好、振幅佳 —— 同款最高掛牌",
@@ -882,7 +887,7 @@
     "⚠️ 錶殼材質、內蓋 hallmark —— <b>未確認，需補相</b>",
     "⚠️ 前蓋（hunter 蓋）／鉸位 —— <b>未確認，需補相</b>",
     "⚠️ 錶徑、重量 —— <b>未量</b>",
-    "⚠️ 行走狀況、每日誤差 —— <b>未測</b>"
+    "行走狀況：<b>正常</b> ✓ —— 收藏者 2026-12-03 親口確認「喺行」；每日誤差未測（需日差計時）"
    ],
    "tags": [
     "Hamilton",
@@ -909,7 +914,7 @@
     "Pocket Watch Database 尺碼參考表 — 18s = 44.87 mm（1.767 in）；美國 18s 因 6/30\" 落差實測 1.800\" = 45.72 mm",
     "eBay 實查掛牌價（2026-12-02）— Grade 925 同款 18s 17 石，US$100（唔行）至 US$576（已保養）"
    ],
-   "updated": "2026-12-02"
+   "updated": "2026-12-03"
   },
   {
    "id": "agarwood-001",
