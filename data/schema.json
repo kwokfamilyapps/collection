@@ -175,6 +175,80 @@
    ]
   },
   {
+   "key": "revenue",
+   "zh": "印花稅票",
+   "emoji": "🧾",
+   "auth_ok": [
+    "genuine",
+    "pending"
+   ],
+   "auth_bad": [
+    "replica"
+   ],
+   "fields": [
+    {
+     "k": "catalog_no",
+     "zh": "目錄編號（《中國印花稅票目錄》）",
+     "u": "",
+     "t": "text"
+    },
+    {
+     "k": "denomination",
+     "zh": "面值",
+     "u": "",
+     "t": "text"
+    },
+    {
+     "k": "colour",
+     "zh": "刷色",
+     "u": "",
+     "t": "text"
+    },
+    {
+     "k": "perf",
+     "zh": "齒孔",
+     "u": "",
+     "t": "text"
+    },
+    {
+     "k": "printing",
+     "zh": "印刷方式",
+     "u": "",
+     "t": "text"
+    },
+    {
+     "k": "paper",
+     "zh": "紙質",
+     "u": "",
+     "t": "text"
+    },
+    {
+     "k": "size",
+     "zh": "圖幅",
+     "u": "mm",
+     "t": "text"
+    },
+    {
+     "k": "block",
+     "zh": "連票形式",
+     "u": "",
+     "t": "text"
+    },
+    {
+     "k": "condition",
+     "zh": "品相",
+     "u": "",
+     "t": "text"
+    },
+    {
+     "k": "provenance",
+     "zh": "來源",
+     "u": "",
+     "t": "text"
+    }
+   ]
+  },
+  {
    "key": "watch",
    "zh": "手錶",
    "emoji": "⌚",
